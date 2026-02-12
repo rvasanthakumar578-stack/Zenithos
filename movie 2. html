@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Select Seats</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background: #f5f5f5;
+            padding-top: 30px;
+        }
+        .screen {
+            background: #444;
+            color: white;
+            padding: 10px;
+            width: 60%;
+            margin: auto;
+            border-radius: 5px;
+        }
+        .seats {
+            margin-top: 30px;
+            display: grid;
+            grid-template-columns: repeat(10, 1fr);
+            gap: 8px;
+            justify-content: center;
+        }
+        .seat {
+            width: 30px;
+            height: 30px;
+            background: #ddd;
+            border-radius: 4px;
+            cursor: pointer;
+            line-height: 30px;
+        }
+        .seat.selected {
+            background: #f84464;
+            color: white;
+        }
+        button {
+            margin-top: 25px;
+            padding: 10px 20px;
+            background: #f84464;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+    </style>
+
+    <script>
+        function toggleSeat(seat) {
+            seat.classList.toggle("selected");
+        }
+        function proceed() {
+            alert("Seats booked successfully!");
+        }
+    </script>
+</head>
+<body>
+
+    <div class="screen">SCREEN THIS WAY</div>
+
+    <div class="seats">
+        <div class="seat" onclick="toggleSeat(this)">A1</div>
+        <div class="seat" onclick="toggleSeat(this)">A2</div>
+        <div class="seat" onclick="toggleSeat(this)">A3</div>
+        <div class="seat" onclick="toggleSeat(this)">A4</div>
+        <div class="seat" onclick="toggleSeat(this)">A5</div>
+        <div class="seat" onclick="toggleSeat(this)">B1</div>
+        <div class="seat" onclick="toggleSeat(this)">B2</div>
+        <div class="seat" onclick="toggleSeat(this)">B3</div>
+        <div class="seat" onclick="toggleSeat(this)">B4</div>
+        <div class="seat" onclick="toggleSeat(this)">B5</div>
+    </div>
+
+    <button onclick="proceed()">Proceed to Payment</button>
+
+</body>
+</html>
